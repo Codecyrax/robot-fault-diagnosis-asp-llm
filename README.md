@@ -2,7 +2,7 @@
 
 A hybrid **Neuro-Symbolic AI** prototype for robot fault diagnosis that combines a **Large Language Model (LLM)** with **Answer Set Programming (ASP)** using **Clingo**.
 
-Instead of relying only on an LLM, which can produce invalid plans or miss logical constraints, this system pairs **rule-based reasoning (Clingo)** with **natural-language explanation and inspection advice (Llama-3.1-8B-Instruct)**. The model runs locally on a single T4 GPU using 5-bit quantized GGUF weights via `llama.cpp`.
+Instead of relying only on an LLM, which can hallucinate and produce invalid plans or miss logical constraints, this system pairs formal, mathematical or **rule-based reasoning (Clingo)** with **natural-language explanation and inspection advice (Llama-3.1-8B-Instruct)**. The model runs locally on a single T4 GPU using 5-bit quantized GGUF weights via `llama.cpp`.  
 
 ---
 
